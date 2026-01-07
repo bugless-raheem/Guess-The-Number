@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div
+      class="bg-linear-to-br from-blue-400 to-cyan-400 min-h-screen flex items-center justify-center"
+    >
+      <div>
+        <h1 class="text-[40px] px-14 text font-extrabold text-cyan-700">
+          Simple web guess the number game!!!
+        </h1>
+        <br /><br />
+        <h2 id="correct" class="text-[40px] px-14 text text-green-500"></h2>
+      </div>
+
+      <div class="h-96 w-96 bg-cyan-600 rounded-4xl">
+        <p class="text-cyan-900 text-[25px] px-10 pt-4">
+          Pick a number from 1 - 100
+        </p>
+        <br /><br />
+        <p class="text-red-500 text-[15px] px-10" id="errors"></p>
+        <br /><br /><br />
+        <input
+          id="number"
+          placeholder="Number:"
+          type="number"
+          class="text-cyan-950 text-3xl w-[32%] mx-[32%] bg-cyan-400 rounded-xl text-center"
+        /><br /><br /><br />
+        <div class="flex justify-between px-5">
+          <button
+            id="check"
+            type="button"
+            class="bg-cyan-950 rounded-3xl text-cyan-400 cursor-pointer h-20 w-40 hover:bg-cyan-400 hover:text-cyan-950 transition-all duration-300"
+          >
+            check!
+          </button>
+          <button
+            id="playAgain"
+            type="button"
+            class="bg-cyan-950 rounded-3xl text-cyan-400 cursor-pointer h-20 w-40 hover:bg-cyan-400 hover:text-cyan-950 transition-all duration-300"
+          >
+            play again!
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
